@@ -1,0 +1,50 @@
+#!/bin/sh
+# Wrapper for the Ookla Speedtest CLI.
+#
+# Defaults to the Singtel - Singapore server (id 13623) so that a bare
+# `speedtest` call does not fall back to a random nearby server.
+#
+# The default is only applied when no server was requested on the command
+# line. Explicit flags are always honoured, e.g.:
+#   speedtest -s 55670    # override the server
+#   speedtest -o host:8080
+#   speedtest -L          # list nearest servers (no test is run)
+#   speedtest --help      # no test is run
+#
+# Set SPEEDTEST_SERVER="" to disable the default entirely.
+# Set SPEEDTEST_SERVER=1234 to use a different default server id.
+
+SPEEDTEST_DEFAULT_SERVER="${SPEEDTEST_SERVER-13623}"
+
+# Argparse flags that perform a non-test action; they must run untouched.
+passthrough=0
+server_set=0
+next_is_value=0
+
+exec_bin="${SPEEDTEST_BIN:-$HOME/.local/bin/speedtest-bin}"
+
+for arg in "$@"; do
+	if [ "$next_is_value" = 1 ]; then
+		next_is_value=0
+		continue
+	fi
+	case "$arg" in
+		-s | -o | --server-id | --host | --server-id=* | --host=* | --interface=* | --ip=* | --ca-certificate=* | --format=* | --unit=* | --progress=* | --precision=* | --output-header | --selection-details | --progress-update-interval=*)
+			case "$arg" in
+				-s | --server-id | -o | --host) next_is_value=1 ;;
+			esac
+			case "$arg" in
+				-s | --server-id | -o | --host | --server-id=* | --host=*) server_set=1 ;;
+			esac
+			;;
+		-h | --help | -V | --version | -L | --servers)
+			passthrough=1
+			;;
+	esac
+done
+
+if [ "$passthrough" = 1 ] || [ "$server_set" = 1 ] || [ -z "$SPEEDTEST_DEFAULT_SERVER" ]; then
+	exec "$exec_bin" "$@"
+fi
+
+exec "$exec_bin" -s "$SPEEDTEST_DEFAULT_SERVER" "$@"

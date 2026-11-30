@@ -1,0 +1,12 @@
+[Unit]
+Description=Re-check the GPU recorder changes (DarkShadowShell updates undo them)
+
+[Timer]
+# after login, then every half hour: an update in a running session is repaired without a reboot
+OnStartupSec=1min
+OnUnitActiveSec=30min
+AccuracySec=1min
+Unit=rice-gpu-recorder.service
+
+[Install]
+WantedBy=timers.target

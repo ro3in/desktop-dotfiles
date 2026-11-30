@@ -1,0 +1,9 @@
+[sie][DeepFilterNet#0]
+attenuationLimit=40
+maxDfProcessingThreshold=20
+maxErbProcessingThreshold=30
+minProcessingBuffer=0
+minProcessingThreshold=-10
+model=1
+monoProcessing=true
+postFilterBeta=0.019999999552965164

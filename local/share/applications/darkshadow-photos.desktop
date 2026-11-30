@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Photos
+Name[pl]=Zdjęcia
+GenericName=Photo viewer
+Comment=Photo viewer of DarkShadow's Shell
+Icon=darkshadow-photos
+Exec=/home/robin/.local/bin/rice-app photos %U
+Terminal=false
+StartupNotify=false
+Categories=Graphics;Viewer;Photography;
+Keywords=pictures;gallery;images;
+MimeType=image/jpeg;image/png;image/webp;image/gif;image/bmp;image/avif;image/tiff;image/svg+xml;image/x-icon;image/jxl;image/heif;

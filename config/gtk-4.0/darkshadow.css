@@ -1,0 +1,42 @@
+/* DarkShadow's Shell: your file manager and the other GTK apps in the wallpaper's colors (Settings > Desktop >
+   Look & Feel). Written again when the wallpaper changes: put your own CSS in gtk.css. */
+@define-color accent_color #ffb694;
+@define-color accent_bg_color #ffb694;
+@define-color accent_fg_color #542104;
+@define-color window_bg_color rgba(26, 18, 14, 0.8);
+@define-color window_fg_color #f0dfd8;
+@define-color view_bg_color rgba(34, 26, 22, 0.74);
+@define-color view_fg_color #f0dfd8;
+@define-color headerbar_bg_color rgba(39, 30, 26, 0.86);
+@define-color headerbar_fg_color #f0dfd8;
+@define-color headerbar_backdrop_color rgba(26, 18, 14, 0.8);
+@define-color headerbar_border_color #52443d;
+@define-color sidebar_bg_color rgba(39, 30, 26, 0.84);
+@define-color sidebar_fg_color #f0dfd8;
+@define-color sidebar_backdrop_color rgba(34, 26, 22, 0.78);
+@define-color sidebar_border_color #52443d;
+@define-color secondary_sidebar_bg_color rgba(34, 26, 22, 0.78);
+@define-color secondary_sidebar_fg_color #f0dfd8;
+@define-color card_bg_color #322824;
+@define-color card_fg_color #f0dfd8;
+@define-color popover_bg_color #322824;
+@define-color popover_fg_color #f0dfd8;
+@define-color dialog_bg_color #271e1a;
+@define-color dialog_fg_color #f0dfd8;
+@define-color thumbnail_bg_color #322824;
+@define-color thumbnail_fg_color #f0dfd8;
+@define-color destructive_color #ffb4ab;
+
+/* Material 3 look */
+.navigation-sidebar > row, .navigation-sidebar row { border-radius: 24px; margin: 2px 10px; min-height: 40px; }
+.navigation-sidebar > row:selected, .navigation-sidebar row:selected { background-color: #5c4033; color: #ffdbcc; }
+.navigation-sidebar > row:hover:not(:selected) { background-color: alpha(#f0dfd8, 0.10); }
+headerbar button, headerbar .pill, .path-bar button, .linked > button { border-radius: 20px; }
+headerbar entry, headerbar searchentry, searchbar entry { border-radius: 22px; min-height: 40px; }
+gridview > child, gridview child { border-radius: 20px; margin: 4px; padding: 6px; }
+gridview > child:selected, gridview child:selected { background-color: #5c4033; color: #ffdbcc; }
+listview > row, columnview row { border-radius: 14px; margin: 1px 4px; }
+listview > row:selected, columnview row:selected { background-color: #5c4033; color: #ffdbcc; }
+popover > contents, menu, .menu { border-radius: 22px; }
+.card, .view { border-radius: 16px; }
+scrollbar slider { border-radius: 8px; min-width: 6px; min-height: 6px; }

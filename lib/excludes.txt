@@ -1,0 +1,60 @@
+# Never copied into this repo.
+#
+# Two kinds of thing are left out:
+#   1. secrets and machine-specific state (this repo is public)
+#   2. files an app rewrites on every start, so a diff would be noise
+
+# ---- secrets ----
+opencode/
+**/auth.json
+**/credentials
+**/*credential*
+**/cookies*
+**/Cookies*
+**/.netrc
+**/id_rsa*
+**/id_ed25519*
+**/*.pem
+**/*.key
+**/*.p12
+
+# ---- clipboard history: it is full of whatever you copied, including keys ----
+clipboard.json
+
+# ---- app state that changes by itself (names are unique; rsync matches per folder) ----
+*.lock
+**/*.lock
+**/Singleton*
+**/Cache/
+**/cache/
+**/GPUCache/
+**/Code Cache/
+**/CachedData/
+**/blob_storage/
+**/Local Storage/
+**/Session Storage/
+**/Crashpad/
+**/logs/
+**/log/
+installed.sums
+welcome-seen
+whatsnew-seen
+infinite.state
+
+# ---- binaries and AppImages (reinstall them; they do not belong in git) ----
+*.AppImage
+*.so
+*.so.*
+*.bin
+uv
+uvx
+speedtest-bin
+SpotiFLAC*
+
+# ---- editor/OS noise ----
+**/.git/
+**/.DS_Store
+**/*.swp
+**/*~
+**/*.orig
+**/*.rej

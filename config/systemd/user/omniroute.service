@@ -1,0 +1,17 @@
+[Unit]
+Description=OmniRoute AI gateway (headless, AUR omniroute-bin)
+Documentation=https://github.com/cheaper-inference/OmniRoute
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/opt/omniroute-bin/OmniRoute.AppImage --headless --no-sandbox
+Environment=OMNIROUTE_MEMORY_MB=2048
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=40
+KillMode=mixed
+
+[Install]
+WantedBy=default.target

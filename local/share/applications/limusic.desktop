@@ -1,0 +1,9 @@
+[Desktop Entry]
+Categories=AudioVideo;Audio;Music;
+Comment=Youtube Music — desktop YouTube Music client
+Exec=env LD_PRELOAD=/home/robin/.local/lib/limusic-title.so /usr/bin/limusic-app
+StartupWMClass=limusic-app
+Icon=limusic-app
+Name=Youtube Music
+Terminal=false
+Type=Application

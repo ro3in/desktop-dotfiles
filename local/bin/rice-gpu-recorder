@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# rice-gpu-recorder: put the GPU recorder changes back after a shell update.
+# GPU -> gpu-screen-recorder (HEVC, yuv444, explicit QP, sharp text); CPU -> wf-recorder.
+#   rice-gpu-recorder           reapply now
+#   rice-gpu-recorder --check   is it applied?
+exec python3 "$HOME/.config/rice/gpu-recorder/reapply.py" "$@"

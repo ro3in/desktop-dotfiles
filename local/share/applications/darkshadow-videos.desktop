@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Videos
+Name[pl]=Filmy
+GenericName=Video player
+Comment=Video player of DarkShadow's Shell
+Icon=darkshadow-videos
+Exec=/home/robin/.local/bin/rice-app videos %U
+Terminal=false
+StartupNotify=false
+Categories=AudioVideo;Video;Player;
+Keywords=movies;player;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/x-m4v;video/ogg;video/x-flv;

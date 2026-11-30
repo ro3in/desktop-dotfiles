@@ -1,0 +1,28 @@
+{
+  "gaming": {
+    "on": false,
+    "ws": "9",
+    "launchers": true,
+    "fullscreen": false,
+    "nogaps": true,
+    "follow": true
+  },
+  "rules": [
+    {
+      "on": true,
+      "by": "class",
+      "match": "^limusic-app$",
+      "name": "Music",
+      "float": false,
+      "center": false,
+      "w": 0,
+      "h": 0,
+      "ws": "5",
+      "silent": false,
+      "opacity": 1,
+      "fullscreen": false,
+      "maximize": false,
+      "pin": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Weekly desktop config snapshot
+
+[Timer]
+OnCalendar=weekly
+Persistent=true
+RandomizedDelaySec=15m
+
+[Install]
+WantedBy=timers.target

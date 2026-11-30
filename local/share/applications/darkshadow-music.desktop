@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Music
+Name[pl]=Muzyka
+GenericName=Music player
+Comment=Music player of DarkShadow's Shell
+Icon=darkshadow-music
+Exec=/home/robin/.local/bin/rice-app music %U
+Terminal=false
+StartupNotify=false
+Categories=AudioVideo;Audio;Player;
+Keywords=songs;albums;player;
+MimeType=audio/mpeg;audio/flac;audio/x-flac;audio/ogg;audio/x-vorbis+ogg;audio/opus;audio/wav;audio/x-wav;audio/mp4;audio/x-m4a;audio/aac;audio/x-aiff;

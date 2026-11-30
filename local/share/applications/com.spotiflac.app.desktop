@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Version=1.4
+Name=SpotiFLAC
+GenericName=Music Player
+Comment=Play, organize and download your music library
+Exec=env GDK_BACKEND=x11 "/home/robin/.local/bin/SpotiFLAC-v5.2.7-linux-x86_64.AppImage" %U
+Icon=spotiflac-v5.2.7-linux-x86_64
+Terminal=false
+StartupNotify=true
+StartupWMClass=com.spotiflac.app
+Categories=AudioVideo;Audio;Player;Music;
+Keywords=music;player;audio;flac;library;
+MimeType=x-scheme-handler/spotiflac;
+X-AppImage-Version=5.2.7
+
+TryExec=/home/robin/.local/bin/SpotiFLAC-v5.2.7-linux-x86_64.AppImage

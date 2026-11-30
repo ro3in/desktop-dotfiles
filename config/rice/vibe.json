@@ -1,0 +1,12 @@
+{
+ "lyrics": true,
+ "cover": false,
+ "bar": "liquid",
+ "edge": false,
+ "edge_style": "liquid",
+ "island": true,
+ "lock": false,
+ "lyrics_size": "small",
+ "weather": false,
+ "weather_mode": "fireflies"
+}

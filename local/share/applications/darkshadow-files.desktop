@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Files
+Name[pl]=Pliki
+GenericName=File manager
+Comment=File manager of DarkShadow's Shell
+Icon=darkshadow-files
+Exec=/home/robin/.local/bin/rice-app files %U
+Terminal=false
+StartupNotify=false
+Categories=System;FileManager;Utility;
+Keywords=folder;explorer;manager;
+MimeType=inode/directory;

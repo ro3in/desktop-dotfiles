@@ -1,0 +1,23 @@
+{
+  "opts": {
+    "decoration.rounding": 16,
+    "general.gaps_in": 6,
+    "general.gaps_out": 14,
+    "general.border_size": 1
+  },
+  "borders": {},
+  "anim": {
+    "style": "emphasized",
+    "speed": 150
+  },
+  "monitors": {},
+  "binds": [
+    {
+      "keys": "SUPER+G",
+      "cmd": "exec(\"/opt/google/chrome/google-chrome --profile-directory=Default --app=https://gemini.google.com --ozone-platform=wayland --enable-features=AcceleratedVideoDecodeLinuxGL,AcceleratedVideoDecodeLinuxZeroCopyGL,VaapiOnNvidiaGPUs,VaapiIgnoreDriverChecks --disable-features=UseChromeOSDirectVideoDecoder\") },"
+    }
+  ],
+  "autostart": [],
+  "kbd": {},
+  "off": []
+}

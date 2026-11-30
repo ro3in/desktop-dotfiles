@@ -1,0 +1,8 @@
+[Desktop Entry]
+Encoding=UTF-8
+Version=1.0
+Type=Application
+NoDisplay=true
+Exec='/home/robin/.local/bin/SpotiFLAC-v5.2.7-linux-x86_64.AppImage' %u
+Name=SpotiFLAC
+Comment=Custom definition for SpotiFLAC

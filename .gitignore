@@ -1,0 +1,3 @@
+# repo-level ignores (the per-path rules live in lib/excludes.txt)
+.scan.out
+*.tmp

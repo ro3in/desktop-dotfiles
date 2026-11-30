@@ -1,0 +1,10 @@
+[Unit]
+Description=Snapshot the desktop configs into ~/desktop-backup and push
+# only runs when you are logged in (it needs your session, not root)
+ConditionPathIsDirectory=%h/desktop-backup
+
+[Service]
+Type=oneshot
+ExecStart=%h/desktop-backup/backup-now.sh
+Nice=10
+IOSchedulingClass=idle

@@ -1,0 +1,7 @@
+{
+  "theme": "glass",
+  "apps": {
+    "vscode": true,
+    "discord": true
+  }
+}

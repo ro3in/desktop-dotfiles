@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=DarkShadow Settings
+Name[pl]=Ustawienia DarkShadow
+GenericName=Settings
+Comment=Settings of DarkShadow's Shell
+Icon=darkshadow-settings
+Exec=/home/robin/.local/bin/rice-settings
+Terminal=false
+StartupNotify=false
+Categories=Settings;System;
+Keywords=settings;preferences;control;config;ustawienia;

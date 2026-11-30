@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=ZCode
+Comment=ZCode Desktop App
+Exec="/home/robin/.local/opt/zcode/ZCode-4.0.0-linux-x64.AppImage" %U
+Terminal=false
+Type=Application
+Icon=zcode
+Categories=Development;
+MimeType=x-scheme-handler/zcode;
+StartupWMClass=ZCode

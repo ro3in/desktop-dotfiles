@@ -1,0 +1,16 @@
+bibata-cursor-theme-bin
+bottles
+deepfilternet-plus-bin
+disktree-bin
+fvs2
+google-chrome
+limusic-bin
+nomachine
+omniroute-bin
+peaclock
+qimgv-git
+spotify
+spotify-adblock
+t3code-bin
+teamviewer
+vm-curator

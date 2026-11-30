@@ -1,0 +1,20 @@
+[
+  {
+    "name": "SpotiFLAC-v5.2.7-linux-x86_64",
+    "version": "5.2.7",
+    "release_tag": null,
+    "raw_update_info": "",
+    "icon_name": "spotiflac-v5.2.7-linux-x86_64",
+    "description": "Play, organize and download your music library",
+    "desktop_name": "SpotiFLAC",
+    "size_on_disk": 56166904,
+    "environment_variables": [],
+    "command_line_args": "",
+    "path": "/home/robin/.local/bin/SpotiFLAC-v5.2.7-linux-x86_64.AppImage",
+    "update_url": "",
+    "update_type": "none",
+    "repo_owner": null,
+    "repo_name": null,
+    "allow_prerelease": false
+  }
+]

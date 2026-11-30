@@ -1,0 +1,25 @@
+/* Loaded through Limusic's Matugen style slot. Only rebrands the window
+   title text; the rest of the theme is left untouched. */
+header[data-tauri-drag-region] > span.pointer-events-none.absolute {
+	font-size: 0 !important;
+}
+
+header[data-tauri-drag-region] > span.pointer-events-none.absolute::after {
+	content: "Youtube Music";
+	font-size: 0.75rem;
+	font-weight: 500;
+	letter-spacing: 0.025em;
+}
+
+/* Sidebar app header: Limusic -> Youtube Music */
+aside.bg-sidebar > div > span.text-lg.font-bold.tracking-tight {
+	font-size: 0 !important;
+}
+
+aside.bg-sidebar > div > span.text-lg.font-bold.tracking-tight::after {
+	content: "Youtube Music";
+	font-size: 1rem;
+	font-weight: 700;
+	letter-spacing: 0.025em;
+	display: inline-block;
+}
