@@ -65,3 +65,32 @@ systemctl --user link ~/desktop-backup/systemd/desktop-backup.timer
 Add its path to `paths.conf`, then `./sync.sh`. Directories that contain secrets go in
 `lib/excludes.txt` instead — every commit runs `lib/scan-secrets.py` and refuses to save
 anything that looks like a key.
+
+## Scripts
+
+| Script | Does |
+|---|---|
+| `./sync.sh` | copy `$HOME` → this repo, scan for secrets, commit (`--dry-run`, `--no-commit`) |
+| `./restore.sh` | preview a restore; `--yes` writes it, `--yes --packages` installs packages too |
+| `./install-packages.sh` | only the packages (`--dry-run` supported) |
+| `./doctor.sh` | check that every path in `paths.conf` is present and no secret slipped in |
+| `./init-repo.sh` | one time: create the GitHub repo and the pre-commit hook |
+| `./backup-now.sh` | silent sync + commit + push, for the timer |
+
+## Restoring, step by step
+
+```bash
+# 1. fresh DarkShadowShell install (if you want the shell at all)
+git clone https://github.com/shadowww-dev/DarkShadowShell ~/shadows-shell
+cd ~/shadows-shell && ./install.sh
+
+# 2. this snapshot on top
+git clone https://github.com/ro3in/desktop-dotfiles ~/desktop-backup
+cd ~/desktop-backup
+./restore.sh --yes --packages
+
+# 3. log out, log back in
+```
+
+`restore.sh` only adds and replaces files — it never deletes anything from `$HOME`, so
+binaries that this repo does not carry are left in place.
